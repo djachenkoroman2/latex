@@ -1,0 +1,93 @@
+\ProvidesPackage{presentation}[2012/06/06 v1.00 presentation LaTeX Package]
+
+%\RequirePackage{cmap}
+\RequirePackage[cp1251]{inputenc}
+%\RequirePackage[left=2cm,right=2cm,top=2cm,bottom=3cm]{geometry}
+\RequirePackage{array}
+\RequirePackage{longtable}
+%\RequirePackage{ncclatex}
+\RequirePackage{graphicx}
+%\RequirePackage{fancyhdr}
+\RequirePackage[T2A]{fontenc}
+\RequirePackage{pscyr}
+\RequirePackage{eso-pic}
+\RequirePackage{lscape}
+\RequirePackage{mathtext}
+\RequirePackage[russian]{babel}
+\RequirePackage{listings}
+\RequirePackage{color}
+\RequirePackage{verbatim}
+\RequirePackage{tikz}
+%\RequirePackage[unicode=true]{hyperref}
+\RequirePackage{ragged2e}
+% \RequirePackage{BeamerColor}
+\justifying
+\renewcommand{\raggedright}{\leftskip=0pt \rightskip=0pt plus 0cm}
+
+
+\DeclareGraphicsRule{*}{mps}{*}{}
+
+\tikzstyle{format} = [rounded rectangle,
+                      thick,
+                      minimum size=1cm,
+                      draw=red!50!black!50,
+                      top color=white,
+                      bottom color=red!50!black!20,
+                      %font=\itshape,
+                      drop shadow]
+\definecolor{dkgreen}{rgb}{0,0.6,0}
+\definecolor{gray}{rgb}{0.5,0.5,0.5}
+\definecolor{mauve}{rgb}{0.58,0,0.82}
+\lstdefinestyle{sharpc}{language=[Sharp]C, frame=single, rulecolor=\color{blue!80!black}}
+\lstset{language=[Sharp]C,
+   morekeywords={yield,var,get,set,from,select,partial,String,DateTime},
+   breaklines=true,
+   frame=lrtb,
+     keywordstyle=\color{blue},          
+  commentstyle=\color{dkgreen},       
+  stringstyle=\color{brown},       
+   basicstyle=\footnotesize\ttfamily}
+
+\bibliographystyle{gost780s}
+
+\makeatletter
+\renewcommand{\@biblabel}[1]{#1. \hfill}
+\makeatother
+
+%TODO: Стиль презентации
+% \usetheme{Warsaw}
+% \usetheme{AnnArbor}
+\usetheme{Antibes}
+% \usetheme{Berkeley}
+% \usetheme{Berlin}+
+% \usetheme{Berkeley}
+% \usetheme{Boadilla}
+
+%TODO: Цветовая схема
+
+
+% red
+% green
+% blue
+% cyan
+% magenta
+% yellow
+% black
+% darkgray
+% gray
+% lightgray
+% orange
+% violet
+% purple
+% brown
+
+% \usecolortheme{crane}
+% \usecolortheme{orchid}
+% \usecolortheme{whale}
+\usecolortheme[named=black]{structure}
+
+\usefonttheme{serif}
+
+
+
+\newcommand\cs[1]{\lstinline!#1!}
