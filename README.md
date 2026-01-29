@@ -1,8 +1,3 @@
-# Supported tags and respective `Dockerfile` links
-
-- [`latest`, (*src/Dockerfile*)](https://github.com/blan4/docker-latex/blob/master/src/Dockerfile)
-
-[![sigan/latex](http://dockeri.co/image/sigan/latex)](https://hub.docker.com/r/sigan/latex/)
 
 # What is LaTeX?
 
@@ -26,32 +21,3 @@ You can use any other latex commands if you know how.
 
 Also, you can copy scripts from `bin/` folder to you `/usr/local/bin` on the system. So, for example, jupyter-notebook will work.
 
-### Notes
-
-The image assumes that your latex files, styles, and extra files are located in some directory and you run script described above from this location.
-
-# Image Variants
-
-## `sigan/latex:latest`
-
-This is default image with preinstalled and configured TexLive package. Latex extras, science packages, and common fonts are included. Only English and Russian language packs are installed. There is also PSCyr fonts.
-
-# Supported Docker versions
-
-This image is officially supported on Docker version 1.12.0.
-
-Support for older versions (down to 1.6) is provided on a best-effort basis.
-
-Please see [the Docker installation documentation](https://docs.docker.com/installation/) for details on how to upgrade your Docker daemon.
-
-# User Feedback
-
-## Issues
-
-If you have any problems with or questions about this image, please contact us through a [GitHub issue](https://github.com/blan4/docker-latex/issues).
-
-## Contributing
-
-You are invited to contribute new features, fixes, or updates, large or small; we are always thrilled to receive pull requests and do our best to process them as fast as we can.
-
-Before you start to code, we recommend discussing your plans through a [GitHub issue](https://github.com/blan4/docker-latex/issues), especially for more ambitious contributions. This gives other contributors a chance to point you in the right direction, give you feedback on your design, and help you find out if someone else is working on the same thing.
